@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+p {
+  margin: 0px;
+}
+
+.wrapper {
+  background-color: white;
+}
+
+.container {
+  max-width: 1360px;
+  padding: 40px 120px;
+  margin: auto;
+}

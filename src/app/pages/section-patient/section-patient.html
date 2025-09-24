@@ -1,0 +1,11 @@
+<div class="app-clinic">
+  <a routerLink="details">Details</a>
+  <a routerLink="medical-history">Medical History</a>
+  <div class="container">
+    @if (loading){
+    <app-loading-component></app-loading-component>
+    }@else {
+    <router-outlet />
+    }
+  </div>
+</div>

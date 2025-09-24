@@ -1,0 +1,49 @@
+<div class="wrapper">
+  <div class="container">
+    <div class="questions">
+      <h1 class="questions__title">Patient Medical History</h1>
+      <p class="questions__description">
+        Comprehensive medical history assessment for optimal patient care and
+        treatment planning
+      </p>
+      <div class="questions__list">
+        <p-card>
+          <div class="question__card">
+            <div class="question__left">
+              <div class="question__left--icon"></div>
+              <div class="question__left--text">
+                <p>Past Medical History</p>
+                <p>Previous medical conditions, surgeries, hospitalizations</p>
+              </div>
+            </div>
+            <div class="question__right">
+              <p-button
+                label="Yes"
+                variant="outlined"
+                severity="success"
+                (onClick)="showFieldPastMedicalHistory()"
+              />
+              <p-button
+                label="No"
+                severity="secondary"
+                (onClick)="hideFieldPastMedicalHistory()"
+              />
+            </div>
+          </div>
+          @if (isVisibleFieldPastMedicalHistory()) {
+          <p-divider></p-divider>
+          <div class="question__input">
+            <p>Detalles:</p>
+            <textarea
+              pTextarea
+              rows="4"
+              cols="30"
+              fluid
+            ></textarea>
+          </div>
+          }
+        </p-card>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,202 @@
+@import "variables";
+
+.patient_details {
+  max-width: 968px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.personal-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  &_left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    p-avatar {
+      background-color: #dcfce7;
+      color: #00a63e;
+    }
+
+    &-data {
+      p {
+        color: #016630;
+        font-size: 24px;
+        margin: 0px;
+      }
+      div {
+        margin-top: 10px;
+        display: flex;
+        gap: 8px;
+      }
+
+      p-chip:nth-child(1) {
+        color: #008236;
+        background-color: #dcfce7;
+        font-size: 12px;
+        padding: 4px 8px;
+        font-weight: bold;
+        border-radius: 8px;
+      }
+      p-chip:nth-child(2) {
+        color: #c6005c;
+        border: 1px solid #fccee8;
+        background-color: white;
+        font-size: 12px;
+        padding: 4px 8px;
+        font-weight: bold;
+        border-radius: 8px;
+      }
+    }
+  }
+}
+
+.contact-info {
+  &_title {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: $primary-color-dark;
+  }
+
+  &_list {
+    margin-top: 24px;
+    &-item {
+      color: $primary-color;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+
+      p:nth-child(2) {
+        margin-top: 8px;
+        color: $primary-color-dark;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+.medical-info {
+  &_title {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: $primary-color-dark;
+  }
+  &_condition {
+    margin-top: 24px;
+    display: flex;
+    align-items: start;
+    color: $primary-color;
+    gap: 12px;
+    p-chip {
+      margin-top: 8px;
+      color: #1447e6;
+      background-color: #dbeafe;
+      font-size: 12px;
+      padding: 4px 8px;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+  }
+}
+
+.section_contact_medical {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  @media (max-width: 1000px) {
+    flex-direction: column;
+    align-items: normal;
+  }
+  div {
+    flex-grow: 1;
+  }
+}
+
+.section_actions {
+  &-title {
+    color: $primary-color-dark;
+    font-size: 16px;
+  }
+  &-subtitle {
+    color: $primary-color;
+    font-size: 16px;
+  }
+
+  &-options {
+    margin-top: 24px;
+    display: flex;
+    gap: 24px;
+
+    p-button {
+      flex-grow: 1;
+    }
+  }
+}
+
+:host ::ng-deep .btn-history.p-button {
+  background-color: #00a63e;
+  font-size: 14px;
+  padding: 8px 16px;
+  span {
+    margin-left: 8px;
+  }
+}
+
+:host ::ng-deep .btn-option {
+  &.disabled.p-button {
+    background-color: white;
+    border: 1px solid $primary-color-light;
+    color: #9ce5b9;
+    cursor: auto;
+  }
+  &.p-button {
+    background-color: #00a63e;
+    font-size: 14px;
+    padding: 8px 16px;
+    height: 150px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+:host ::ng-deep {
+  & .card-blue.p-card {
+    > div {
+      background-color: $color-blue-50;
+      border: 1px solid $color-blue-200;
+      border-radius: 8px;
+    }
+  }
+}
+
+.loading {
+  color: black;
+  font-size: 24px;
+}
+
+.card-ready-consultation {
+  color: $color-blue-600;
+  display: flex;
+  gap: 6px;
+
+  div {
+    p:nth-child(1) {
+      font-size: 18px;
+      font-weight: bold;
+    }
+    p:nth-child(2) {
+      margin-top: 4px;
+      font-size: 14px;
+    }
+  }
+}

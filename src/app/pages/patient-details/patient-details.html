@@ -1,0 +1,129 @@
+<!-- @defer (on viewport){ -->
+<main class="app-clinic">
+  <div class="container">
+    <div class="patient_details">
+      <p-card class="card">
+        <section class="personal-info">
+          <div class="personal-info_left">
+            <p-avatar label="M" class="avatar" size="xlarge" shape="circle" />
+            <div class="personal-info_left-data">
+              <p>Marco Sullca</p>
+              <div>
+                <p-chip label="ID: NP001" class="chip" />
+                <p-chip label="Masculino, 25 años" class="chip" />
+              </div>
+            </div>
+          </div>
+          <p-button label="Iniciar Historial Médico" styleClass="btn-history">
+            <ng-template #icon>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"
+                ></path>
+                <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                <path d="M10 9H8"></path>
+                <path d="M16 13H8"></path>
+                <path d="M16 17H8"></path>
+              </svg>
+            </ng-template>
+          </p-button>
+        </section>
+      </p-card>
+      <section class="section_contact_medical">
+        <div>
+          <p-card>
+            <div class="contact-info">
+              <div class="contact-info_title">
+                <app-icon-phone size="20"></app-icon-phone>
+                <p>Contact Information</p>
+              </div>
+              <!-- #00a63e -->
+              <div class="contact-info_list">
+                @for(numberPhone of data.numbersContact; track
+                numberPhone.number) {
+                <div class="contact-info_list-item">
+                  <app-icon-phone size="16" stroke="#00a63e"></app-icon-phone>
+                  <div>
+                    <p>{{ numberPhone.type }}</p>
+                    <p>{{ numberPhone.number }}</p>
+                  </div>
+                </div>
+                }
+              </div>
+            </div>
+          </p-card>
+        </div>
+        <div>
+          <p-card>
+            <div class="medical-info">
+              <div class="medical-info_title">
+                <app-icon-heart size="20"></app-icon-heart>
+                <p>Medical Information</p>
+              </div>
+              <div class="medical-info_condition">
+                <app-icon-sheet size="16" stroke="#00a63e"></app-icon-sheet>
+                <div>
+                  <p>Current Condition</p>
+                  <p-chip label="Initial Consultation" />
+                </div>
+              </div>
+            </div>
+          </p-card>
+        </div>
+      </section>
+      <section class="section_actions">
+        <p-card>
+          <p class="section_actions-title">Acciones rápidas</p>
+          <p class="section_actions-subtitle">
+            Elige como proceder con este paciente
+          </p>
+          <div class="section_actions-options">
+            <p-button label="Inicial historial médico" styleClass="btn-option">
+              <app-icon-sheet size="16" stroke="#ffffff"></app-icon-sheet>
+            </p-button>
+            <p-button
+              label="Ver registros previos"
+              styleClass="btn-option disabled"
+            >
+              <app-icon-sheet size="16" stroke="#9ce5b9"></app-icon-sheet>
+            </p-button>
+            <p-button
+              label="Seguimiento del cronograma"
+              styleClass="btn-option disabled"
+            >
+              <app-icon-sheet size="16" stroke="#9ce5b9"></app-icon-sheet>
+            </p-button>
+          </div>
+        </p-card>
+      </section>
+      <p-card class="card-blue">
+        <div class="card-ready-consultation">
+          <app-icon-sheet size="12" stroke="#155dfc"></app-icon-sheet>
+          <div>
+            <p>Listo para iniciar la consulta</p>
+            <p>
+              Haga clic en "Iniciar Historial Médico" para comenzar a recopilar
+              información completa del paciente. Esto le guiará a través del
+              historial médico, los antecedentes familiares y los formularios de
+              examen clínico.
+            </p>
+          </div>
+        </div>
+      </p-card>
+    </div>
+  </div>
+</main>
+<!-- } @placeholder {
+<app-loading-component></app-loading-component>
+} -->
